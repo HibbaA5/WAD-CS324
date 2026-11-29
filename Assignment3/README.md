@@ -42,10 +42,10 @@ Assignment3/
 
 # Demo URLs
 
-| Roll No.    | Name            | Role   | Vercel URL  | GitHub URL             |
-| ----------- | --------------- | ------ | ------------| -----------------------|
-| 04072413003 | Hibba Hussain   | Leader | https://... | https://github.com/... |
-| 04072413032 | Mahnoor Shakeel | Member | https://... | https://github.com/... |
+| Roll No.    | Name            | Role   | Vercel URL                                   | GitHub URL             |
+| ----------- | --------------- | ------ | -------------------------------------------  | ---------------------- |
+| 04072413003 | Hibba Hussain   | Leader | https://wadcs324assignment3-nine.vercel.app/ | https://github.com/HibbaA5/WAD-CS324/tree/main/Assignment3 |
+| 04072413032 | Mahnoor Shakeel | Member | https://assignment3mahnoorshakeel.vercel.app/| https://github.com/mahnoorshakeel77/WAD-CS324-MahnoorShakeel/tree/main/Assignment3 |
 
 # Contributions
 
